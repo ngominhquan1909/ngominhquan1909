@@ -22,6 +22,34 @@
 - 🎯 Goal: grow into a software engineer who can design, build, test, and operate dependable systems.
 
 
+## 🚀 Technologies
+
+<div align="center">
+
+  <p><b><i>Programming Languages</i></b></p>
+  <img src="https://skillicons.dev/icons?i=java,go,python,cpp,rust,js,ts,bash" height="40"/>
+  <br/>
+
+  <p><b><i>Backend & Frameworks</i></b></p>
+  <img src="https://skillicons.dev/icons?i=spring,nodejs,express,gin,react,nextjs,vite,tailwind" height="40"/>
+  <br/>
+
+  <p><b><i>Databases & Caching</i></b></p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis" height="40"/>
+  <br/>
+
+  <p><b><i>DevOps, Infrastructure & Tools</i></b></p>
+  <img src="https://skillicons.dev/icons?i=docker,linux,nginx,git,github,githubactions,bash" height="40"/>
+  <br/>
+
+  <p><b><i>IDEs & Development Tools</i></b></p>
+  <img src="https://skillicons.dev/icons?i=neovim,idea,vscode,vim" height="40"/>
+  <br/>
+
+</div>
+
+
+
 <p align="center">
   <i>Learning by building. Improving through iteration.</i>
 </p>
