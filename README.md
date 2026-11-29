@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://github.com/ngominhquan1909">GitHub</a> ·
   <a href="https://www.linkedin.com/in/mquan1909/">LinkedIn</a> ·
-  <a href="mailto:ngominhquan19092007@gmail.com">Email</a>
+  <a href="">ngominhquan19092007@gmail.com</a>
 </p>
 
 ---
