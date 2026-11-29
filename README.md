@@ -58,6 +58,6 @@
 <p align="center">
   <img
     alt="contribution graph"
-    src="https://raw.githubusercontent.com/ngominhquan1909/ngominhquan1909/output/dist/pacman-contribution-graph.svg"
+    src="https://raw.githubusercontent.com/ngominhquan1909/ngominhquan1909/output/dist/github-contribution-grid-snake.svg"
     width="100%" />
 </p>
