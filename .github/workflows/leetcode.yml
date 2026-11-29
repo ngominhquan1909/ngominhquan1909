@@ -16,7 +16,7 @@ jobs:
       - name: Update LeetCode Stats
         uses: jargonz/leetcode-stats-action@v1.0.0
         with:
-          username: <mquan1909>
+          username: mquan1909
 
       - name: Commit and push changes
         run: |
