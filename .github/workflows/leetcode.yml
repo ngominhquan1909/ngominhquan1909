@@ -1,15 +1,26 @@
 name: Update LeetCode Stats
 on:
   schedule:
-    - cron: '0 17 * * *' 
+    - cron: '0 17 * * *' # Chạy lúc 0h sáng giờ VN
   workflow_dispatch:
+
+permissions:
+  contents: write # Bắt buộc có dòng này để bot được phép push code
 
 jobs:
   update-readme:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
       - name: Update LeetCode Stats
-        uses: jargonz/leetcode-stats-action@v1.0.0 
+        uses: jargonz/leetcode-stats-action@v1.0.0
         with:
           username: <mquan1909>
+
+      - name: Commit and push changes
+        run: |
+          git config user.name "ngominhquan1909"
+          git config user.email "ngominhquan19092007@gmail.com"
+          git add README.md
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: update leetcode stats" && git push)
